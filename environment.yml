@@ -1,0 +1,10 @@
+name: crosstalk
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - numpy=2.4.3
+  - scipy=1.17.1
+  - matplotlib=3.10.8
+  - numba=0.65.0
+  - numbalsoda=0.3.5
